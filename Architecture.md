@@ -1,4 +1,4 @@
-## Principal elements:
+## Principal elements
 * Component: represents a piece of the UI. If the component is whether too big, to complex or can be reused by another components, it should be splitted in more components.
 * Page: it is special type of component, which in most cases represents an entry in the routing module.
 * Model: interfaces definitions which should be used to type data attached to UI components. There should not be models associated to APIs responses, since it may lead to unexpected errors whenever the backend changes it responses definition.
