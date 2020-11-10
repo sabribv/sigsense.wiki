@@ -5,3 +5,5 @@ Principal elements:
 * Service: angular service created for different purposes, such as helper classes.
 * API service: angular service that should be created to handle backend requests. Data manipulation should no be done here.
 * Adapter: angular service with the specific purpose to act as a middleware between one or more API service and UI components. Ideally, components should interact with the backend through an adapter, which is responsible for data manipulation and business logic.
+* Interceptor: used to intercept HTTP requests/responses.
+* Guard: interfaces used for granting/declining routing permisions.
