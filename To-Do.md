@@ -7,3 +7,6 @@ Nice to have improvements not covered for this challenge:
 
 ## Components
 * Implement a reusable table component
+
+## Testing
+* e2e automated tests
