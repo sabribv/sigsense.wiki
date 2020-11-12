@@ -16,4 +16,4 @@ This project can be tested by either running it or deploying it in a local web s
 1. Run the following command:
 `npm run build`
 2. Once the build process has finished, copy the files in /dist/assets into NGINX's html directory.
-3. Open a browser and navigate to the configured page in your NGINX configuration.
+3. Open a browser and navigate to the configured host in your NGINX configuration.
