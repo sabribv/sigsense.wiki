@@ -3,7 +3,7 @@ For this project I have implemented the Model-Adapter design pattern. This way, 
 
 ## Principal elements
 * Component: represents a piece of the UI. If the component is whether too big, to complex or can be reused by another components, it should be splitted into more components.
-* Page: it is special type of component, which in most cases represents an entry in the routing module.
+* Page: it is special type of component, which represents an entry in the routing module.
 * Model: interfaces and classes definitions which should be used to type data attached to UI components.
 * Adapter: angular service with the specific responsibility of transforming the data received by the APIs into modeled objects that will be used throughout the application.
 * Service: angular service created for different purposes, such as helper classes.
