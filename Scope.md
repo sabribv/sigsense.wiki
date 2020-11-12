@@ -8,5 +8,8 @@ For this challenge, I have completed the design requirements. However, there are
 ## Components
 * Implement reusable components: I could have implemented a table component which could be used in other components as well.
 
+## User experience
+* I think that the assets information can be displayed in a non-tabular format, like a list, according to modern UI layouts.
+
 ## Testing
 * e2e automated tests to verify that all business workflows work as expected when adding or changing features.
