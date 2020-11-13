@@ -1,4 +1,4 @@
-For this challenge, I have completed the design requirements. However, there are a few extra features that have not been implemented to keep this project simple as it is not going to be deployed and used in a productive environment. But I also think that they are important to be mention:
+For this challenge, I have completed the design requirements. However, there are a few extra features that have not been implemented to keep this project simple as it is not going to be deployed and used in a productive environment. But I also think that they are important to mention:
 
 ## Project design/architechture
 * Internationalization.
