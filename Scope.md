@@ -10,6 +10,7 @@ For this challenge, I have completed the design requirements. However, there are
 * Implement reusable components: I could have implemented a table component which could be used in other components as well.
 
 ## User experience
+* Mobile support.
 * I think that the assets information can be displayed in a non-tabular format, like a list, according to modern UI layouts.
 
 ## Testing
